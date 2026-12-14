@@ -12,7 +12,7 @@ def set_aws_api_key():
 @pytest.mark.parametrize(
     "model_id",
     [
-        "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+        "us.anthropic.claude-haiku-4-5-20251001-v1:0",
     ],
 )
 def test_connect_to_bedrock(model_id: str):
