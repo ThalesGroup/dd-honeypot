@@ -1,8 +1,8 @@
 boto3==1.39.4
 mysql-mimic==2.6.4
-paramiko==3.5.1
+paramiko==5.0.0
 requests==2.32.4
 sqlglot==27.0.0
 sqlite-utils==3.38
 telnetlib3==2.0.4
-Flask==3.1.1
+Flask==3.1.3
